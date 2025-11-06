@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class-06</title>
+  <link rel="stylesheet" href="juba.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    .card {
+      width: 250px;
+      background-color: #ffffff;
+      border: 1px solid #dee2e6;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      padding-bottom: 15px;
+      margin: 20px auto;
+    }
+
+    .card-header {
+      background-color: #1e6091;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 600;
+      padding: 10px;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .card img {
+      width: 200px;
+      height: 200px;
+      border-radius: 8px;
+      margin: 10px 10px;
+    }
+
+    .card h4 {
+      font-size: 14px;
+      margin: 10px 0;
+      color: #333333;
+    }
+
+    .btn {
+      background-color: #0077b6;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 16px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    i.bi.bi {
+      color: rgb(250, 248, 248);
+    }
+
+    i.bi-youtube {
+      color: rgb(244, 247, 244);
+    }
+
+    .btn:hover {
+      background-color: #00b4d8;
+    }
+  </style>
+</head>
+
+
+
+<body>
+  <!-- Header Start Here -->
+  <div class="container-fluid bgc">
+    <div class="row">
+      <div class="col-md-1">
+        <img src="Pic/Cumilla Logo.jpeg" class="img-fluid rounded-pill" width="70" alt="">
+      </div>
+      <div class="col-md-11">
+        <h3 class="text-light title">Cumilla Polytechnic Institute</h3>
+        <h3 class="text-light title">Kotbari, Cumilla</h3>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- Navber Start Here -->
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark canva  sticky-top mx-0">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="javascript:void(0)"><img src="Pic/cpi.jpg" class="img-fluid rounded-pill" width="50"
+          alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact_us.html">Contact us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="photo_gallary.html">Photo Gallary</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Academics
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Academic Calender </a></li>
+              <li><a class="dropdown-item" href="departments.html">Depertments</a></li>
+              <li><a class="dropdown-item" href="#">Faculty Member</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="text" placeholder="Search">
+          <button class="btn btn-primary" type="button">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- Navber End Here -->
+
+
+
+  <!-- Carousel -->
+  <div class="position">
+    <div id="demo" class="carousel slide banner" data-bs-ride="carousel">
+
+      <!-- Indicators/dots -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+      </div>
+
+      <!-- The slideshow/carousel -->
+      <div class="carousel-inner logo_banner">
+        <div class="carousel-item active">
+          <img src="Pic/baner1.jpg" alt="Los Angeles" class="d-block w-100" width="960" height="400">
+        </div>
+        <div class="carousel-item">
+          <img src="Pic/baner2.jpg" alt="Chicago" class="d-block w-100" width="960" height="400">
+        </div>
+        <div class="carousel-item">
+          <img src="Pic/baner3.jpg" alt="New York" class="d-block w-100" width="960" height="400">
+        </div>
+      </div>
+
+      <!-- Left and right controls/icons -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- Carousel end Here -->
+
+    <div class="site_logo">
+      <img src="Pic/cpi.jpg" width="70" height="60" class="img-fluid rounded-pill" alt="">
+      <h3 class="text-light title">Cumilla Polytechnic Institute,Cumilla</h3>
+    </div>
+  </div>
+
+
+  <!-- Main Content Start Here -->
+  <div class="container-fluid" style="margin-top: 20px;">
+    <div class="row">
+      <div class="col-sm-8">
+        <div class="admin_notice">
+          <h3 style="padding-left: 10px; margin-right: 100px; background-color: #0077b6; color: #f8f7f7;">Notice Board
+          </h3>
+          <ul>
+            <li><a style="color: #ffffff;" href="">এইচএসসি (বিএম-বিএমটি, ভোকেশনাল) ও ডিপ্লোমা ইন কমার্স ১ম বর্ষ
+                পরীক্ষা-২০২৫ এর ফলাফল পুনঃনিরীক্ষণের বিজ্ঞপ্তি</a></li>
+            <li><a style="color: #ffffff;" href="">ডিপ্লোমা ইন ইঞ্জিনিয়ারিং শিক্ষাক্রমের (জুলাই -আগস্ট, ২০২৫ খ্রি. মাসে
+                অনুষ্ঠিত) পরীক্ষা-২০২৪ এর পুনঃনিরীক্ষণ সংক্রান্ত বিজ্ঞপ্তি</a></li>
+            <li><a style="color: #ffffff;" href="">জেডি (ভোকেশনাল) ও জেএস (ভোকেশনাল) শিক্ষাক্রমের প্রযোজ্যতার
+                স্পষ্টীকরণের বিজ্ঞপ্তি</a></li>
+            <li><a style="color: #ffffff;" href="">এসএসসি (ভোকেশনাল) ও দাখিল (ভোকেশনাল) নবম শ্রেণি পরীক্ষা ২০২৫
+                সংক্রান্ত নির্দেশনাবলী</a></li>
+            <li><a style="color: #ffffff;" href="">ডিপ্লোমা ইন মেডিকেল টেকনোলজি শিক্ষাক্রমে ব্যবহারিক পরীক্ষার কেন্দ্র
+                তালিকার বিজ্ঞপ্তি </a></li>
+          </ul>
+        </div>
+
+        <div class="row" style="margin-top: 10px;">
+          <div class="col-sm-6">
+            <h3>Welcome to CUMILLA POLYTECHNIC INSTITUTE</h3>
+
+            About Us by Cumilla Polytechnic Institute (CPI):
+            Cumilla Polytechnic Institute is a largest and presumed Government polytechnic institute in Kotbari,
+            Comilla, BD which was recognized in 1962 year. This polytechnic has measured by the Management of Bangladesh
+            and under the Bangladesh Technical Education Board Instruction Category in BD.
+            Cumilla Polytechnic Institute(CPI) deliver 4 years Diploma in Engineering Sequence below the Bangladesh
+            Technical Education Board (BD)by preserving International Standard of Diploma Engineering progression.
+          </div>
+          <div class="col-sm-6">
+            <h3>Welcome to Computer Technology by Comilla Polytechnic Institute (CPI):</h3>
+
+
+            Computer Engineering is a active and repeatedly involving occupation and the most diverse amongst all
+            engineering disciplines. Computer Engineering is significant to improve the IT scheme with the stresses or
+            requirements to modern society. It has a long custom of to improve the Programming, Software Emerging,
+            Database Management Organization, Networking, and Web Developing as desirable. For inspiring and
+            enstrengthing of info technology in Bangladesh. Administration of Bangladesh has occupied decision and
+            creativity to introduce the Computer Technology in Comilla Polytechnic Institute (CPI) and in this
+            admiration Department of Computer knowledge in Diploma in Engineering equal has been familiarizedin 2002
+            years.
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-12">
+            <div class="p_ple_msg">
+              <h3>Principle Message</h3>
+              <img src="Pic/niloy.jpg" style="height: 200px;width: 180px;float: left;padding-right: 15px;" alt="">
+              <p style="text-align: justify;">Ami Niloy. Ami Qatar air, Air Emirates er Co-founder. recently bangladesh
+                e aschi kichu kaj e. sobar kothay amar air lines er ekta web site banailam. jeno apnader help hoy. to
+                apnara jokhn e biman fly korben. cause ei airlines ekta brand.apnara jokhn fly korben tokhn ami apnader
+                discount dibo jokhn apnar [sajid vai] ei promo code use korben. aaj ar kichu na boli. onk kaj korlam. ar
+                valo lagteche na. ekhn time to rest, so bye. Emirates sees highest-ever profit in 2022 of $2.9B after
+                ...Emirates is a major international airline based in Dubai, United Arab Emirates, known for its rapid
+                growth, modern fleet, and extensive global network of over 150 destinations. As a subsidiary of The
+                Emirates Group, it is one of the two flag carriers of the UAE. The airline is recognized for its focus
+                on customer experience, offering a variety of cabin classes, a loyalty program called Emirates Skywards,
+                and extensive in-flight entertainment. About Emirates Based in Dubai: The airline's main hub is Dubai
+                International Airport's Terminal 3. Part of The Emirates Group: Emirates is a subsidiary of the Emirates
+                Group, which includes other brands like dnata, a global air services provider. Global reach: It flies to
+                destinations across six continents, connecting people worldwide. Modern fleet: Emirates operates one of
+                the world's youngest fleets, with a large number of Airbus A380 and Boeing 777 aircraft. Services and
+                features Cabin classes: Emirates offers different cabin classes, including Economy, Business, and First
+                Class, with features tailored to each. Emirates Skywards: This is the airline's frequent flyer program,
+                which offers members rewards, upgrades, and lounge access. In-flight entertainment: The airline provides
+                a wide variety of entertainment options through its ice system, including movies, live TV, sports, and
+                music in multiple languages. Connectivity: Passengers can stay connected with Wi-Fi available on board
+                many flights. History and awards Founded: Emirates began operations in 1985 with just two aircraft.
+                wards: The airline has received over 400 awards for excellence in the global aviation industry.</p>
+            </div>
+
+            <div class="p_ple_msg" style="margin-top: 10px;">
+              <h3>Vice-Principle Message</h3>
+              <img src="Pic/amman1.jpg" style="height: 200px;width: 180px;float: left;padding-right: 15px;" alt="">
+              <p style="text-align: justify;">Not everyone gets one, but everyone deserves a friend who holds you when
+                the world lets go — a friend who stays, till the very last breath.”☺️🫁👬</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-4">
+        <div class="sidebar text-center">
+          <div class="card">
+            <div class="card-header">Principle</div>
+            <img src="Pic/niloy.jpg" alt="Principal Photo">
+            <h4>Shajid Islam Niloy</h4>
+            <button class="btn">Details</button>
+          </div>
+        </div>
+        <div class="sidebar text-center">
+          <div class="card">
+            <div class="card-header"> Vice Principle</div>
+            <img src="Pic/amman1.jpg" alt="Principal Photo">
+            <h4>Aminul Islam Amman</h4>
+            <button class="btn">Details</button>
+          </div>
+        </div>
+
+        <div class="sidebar">
+          <h4 class="p_ple">Google Map</h4>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d228.79051742431903!2d91.13673626066957!3d23.437069340367866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37547f2f94fc6a39%3A0x3cc0e0e8cdfa942f!2sComputer%20Technology!5e0!3m2!1sen!2sbd!4v1760812159536!5m2!1sen!2sbd"
+            width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="sidebar">
+          <h4 class="p_ple">Important Links</h4>
+          <ul>
+            <li><a href="https://bteb.gov.bd/">BTEB</a></li>
+            <li><a href="https://techedu.gov.bd/">DTE</a></li>
+            <div class="card-header">জাতীয় সংগীত</div>
+
+            <audio controls autoplay muted>
+              <source src="horse.ogg" type="audio/ogg">
+              <source
+                src="https://shed.portal.gov.bd/sites/default/files/files/shed.portal.gov.bd/page/252f2bf9_677f_48e7_8546_7cb5287d899d/bd_national_anthem.mp3"
+                type="audio/mpeg">
+
+            </audio>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- Footer Start Here -->
+  <div style="margin-top: 20px;" class="container-fluid bg-dark text-light">
+    <div class="row">
+      <div style="margin-top: 15px;" class="col-md-3">
+        © 2025 Jubayer Islam | All Right Reserved.
+      </div>
+      <div style="margin-top: 15px;" class="col-md-3">
+        <h4>Footer Menu</h4>
+        <ul>
+
+          <li><a href="#"> Home</a></li>
+          <li><a href="contact_us.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="photo_gallary.html">Gallary</a></li>
+        </ul>
+      </div>
+      <div style="margin-top: 15px;" class="col-md-3">
+        <h4>Institute Address</h4>
+        <p><i class="bi bi-geo-alt"></i>Kotbari, Cumilla</p>
+        <p><i class="bi bi-envelope-arrow-up"></i> 12jubayerislam@gmail.com</p>
+      </div>
+      <div style="margin-top: 15px;" class="col-md-3">
+
+        <h4>Social Links</h4>
+
+        <a href="https://www.facebook.com/12jubayerisla" target="_blank" class="btn btn-success">
+          <i class="bi bi-facebook"></i> Follow us</a>
+
+        <a href="https://wa.me/8801926655939" target="_blank" class="btn btn-success">
+          <i class="bi bi-whatsapp"></i> Chat on WhatsApp</a>
+
+        <a href="https://m.me/12jubayerisla" target="_blank" class="btn btn-success">
+          <i class="bi bi-messenger"></i></i> Chat on Messenger</a>
+
+        <a style="margin-top: 10px;" href="https://www.instagram.com/jubayer_islam_63?igsh=MWpjczkwb2RmYXk3eg=="
+          target="_blank" class="btn btn-success">
+          <i class="bi bi-instagram"></i></i> Follow us</a>
+
+        <a href="https://www.youtube.com/@jubayerislam1935" target="_blank" class="btn btn-success">
+          <i class="bi bi-youtube"></i></i> Follow us</a>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
